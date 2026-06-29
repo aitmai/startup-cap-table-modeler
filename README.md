@@ -4,11 +4,20 @@
 
 [![Author](https://img.shields.io/badge/author-aitmai-black?style=flat-square&logo=github)](https://github.com/aitmai)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![Deploy](https://img.shields.io/badge/deploy-Vercel-black?style=flat-square&logo=vercel)](https://vercel.com)
+[![Deploy](https://img.shields.io/badge/deploy-Vercel-black?style=flat-square&logo=vercel)](https://startup-cap-table-modeler-2jcfw054y-aitmai1.vercel.app)
+[![Live Demo](https://img.shields.io/badge/live-demo-00C9A7?style=flat-square)](https://startup-cap-table-modeler-2jcfw054y-aitmai1.vercel.app)
+
+---
+
+## Preview
+
+![Startup Cap Table Modeler](startup-cap-table-modeler.jpg)
 
 ---
 
 ## Overview
+
+**🔗 Live demo: [startup-cap-table-modeler-2jcfw054y-aitmai1.vercel.app](https://startup-cap-table-modeler-2jcfw054y-aitmai1.vercel.app)**
 
 A browser-based cap table tool that models startup equity from Day 0 through a Series B and exit. Built to demonstrate VC-associate-level financial fluency — the same mechanics used in real deal diligence.
 
@@ -88,6 +97,8 @@ vercel
 ```
 
 Or connect the repo to [vercel.com](https://vercel.com) and deploy with one click — no configuration needed.
+
+**Live deployment:** [startup-cap-table-modeler-2jcfw054y-aitmai1.vercel.app](https://startup-cap-table-modeler-2jcfw054y-aitmai1.vercel.app)
 
 ---
 
